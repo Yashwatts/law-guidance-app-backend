@@ -35,7 +35,7 @@ app.use(limiter);
 
 // CORS configuration
 app.use(cors({
-  origin: ['https://your-vercel-app.vercel.app'], // Replace with your actual Vercel frontend URL
+  origin: ['https://law-guidance-app-frontend.vercel.app'], // Replace with your actual Vercel frontend URL
   methods: ['GET', 'POST', 'OPTIONS'],
   allowedHeaders: ['Content-Type', 'Authorization']
 }));
