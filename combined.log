@@ -1,0 +1,67 @@
+{"level":"info","message":"Server is running on port 5000","timestamp":"2025-09-03T09:37:21.328Z"}
+{"level":"info","message":"POST /api/analyze-breach","timestamp":"2025-09-03T09:38:22.633Z"}
+{"level":"info","message":"POST /api/analyze-breach","timestamp":"2025-09-03T09:38:59.477Z"}
+{"level":"info","message":"POST /api/find-case-type","timestamp":"2025-09-03T09:40:02.862Z"}
+{"level":"info","message":"POST /api/find-case-type","timestamp":"2025-09-03T09:40:22.657Z"}
+{"level":"info","message":"GET /api/rights-library?page=1&limit=5","timestamp":"2025-09-03T09:40:48.158Z"}
+{"level":"info","message":"GET /api/rights-library?page=1&limit=5","timestamp":"2025-09-03T09:40:48.164Z"}
+{"level":"info","message":"GET /api/rights-library?page=2&limit=5","timestamp":"2025-09-03T09:40:58.995Z"}
+{"level":"info","message":"GET /api/rights-library?category=rental&page=1&limit=5","timestamp":"2025-09-03T09:41:02.792Z"}
+{"level":"info","message":"GET /api/rights-library?category=employment&page=1&limit=5","timestamp":"2025-09-03T09:41:07.350Z"}
+{"level":"info","message":"GET /api/search-rights?query=hi","timestamp":"2025-09-03T09:42:29.101Z"}
+{"level":"info","message":"GET /api/search-rights?query=hi","timestamp":"2025-09-03T09:42:40.916Z"}
+{"level":"info","message":"GET /api/search-rights?query=hi","timestamp":"2025-09-03T09:42:43.268Z"}
+{"level":"info","message":"GET /api/search-rights?query=hi","timestamp":"2025-09-03T09:42:50.126Z"}
+{"level":"info","message":"GET /api/search-rights?query=hi","timestamp":"2025-09-03T09:42:51.885Z"}
+{"level":"info","message":"GET /api/search-rights?query=My+landlord+is+not+returning+my+security+fees+from+past+2+years","timestamp":"2025-09-03T09:42:56.744Z"}
+{"level":"info","message":"GET /api/search-rights?query=My+landlord+is+not+returning+my+security+fees+from+past+2+years","timestamp":"2025-09-03T09:42:58.769Z"}
+{"level":"info","message":"GET /api/search-rights?query=wrongful+termination","timestamp":"2025-09-03T09:43:00.827Z"}
+{"level":"info","message":"Server is running on port 5000","timestamp":"2025-09-03T09:59:38.892Z"}
+{"level":"info","message":"POST /api/find-case-type","timestamp":"2025-09-03T10:00:41.973Z"}
+{"level":"info","message":"GET /favicon.svg","timestamp":"2025-09-03T10:02:53.024Z"}
+{"level":"info","message":"POST /api/analyze-breach","timestamp":"2025-09-03T10:10:07.999Z"}
+{"level":"info","message":"POST /api/find-case-type","timestamp":"2025-09-03T10:10:34.350Z"}
+{"level":"info","message":"POST /api/find-case-type","timestamp":"2025-09-03T10:10:45.906Z"}
+{"level":"info","message":"POST /api/find-case-type","timestamp":"2025-09-03T10:10:46.990Z"}
+{"level":"info","message":"POST /api/find-case-type","timestamp":"2025-09-03T10:13:00.936Z"}
+{"level":"info","message":"Server is running on port 5000","timestamp":"2025-09-03T10:25:06.617Z"}
+{"level":"info","message":"GET /main.83c9d1a12834a481c158.hot-update.json","timestamp":"2025-09-03T10:25:20.242Z"}
+{"level":"info","message":"POST /api/analyze-breach","timestamp":"2025-09-03T10:26:00.973Z"}
+{"level":"info","message":"POST /api/find-case-type","timestamp":"2025-09-03T10:26:39.824Z"}
+{"level":"info","message":"POST /api/find-case-type","timestamp":"2025-09-03T10:28:53.676Z"}
+{"level":"info","message":"POST /api/get-case-details","timestamp":"2025-09-03T10:29:11.152Z"}
+{"level":"info","message":"Server is running on port 5000","timestamp":"2025-09-03T10:39:57.906Z"}
+{"level":"info","message":"POST /api/analyze-breach","timestamp":"2025-09-03T10:41:58.230Z"}
+{"level":"info","message":"POST /api/analyze-breach","timestamp":"2025-09-03T10:42:42.409Z"}
+{"level":"info","message":"POST /api/find-case-type","timestamp":"2025-09-03T10:43:22.506Z"}
+{"level":"info","message":"POST /api/find-case-type","timestamp":"2025-09-03T10:43:26.307Z"}
+{"level":"info","message":"POST /api/get-case-details","timestamp":"2025-09-03T10:43:51.448Z"}
+{"level":"info","message":"POST /api/get-case-details","timestamp":"2025-09-03T10:44:11.882Z"}
+{"level":"info","message":"POST /api/get-case-details","timestamp":"2025-09-03T10:44:27.509Z"}
+{"level":"info","message":"Server is running on port 5000","timestamp":"2025-09-03T13:13:55.887Z"}
+{"level":"info","message":"GET /favicon.svg","timestamp":"2025-09-03T13:14:23.376Z"}
+{"level":"info","message":"GET /favicon.svg","timestamp":"2025-09-03T13:14:23.558Z"}
+{"level":"info","message":"POST /api/analyze-breach","timestamp":"2025-09-03T13:15:09.962Z"}
+{"level":"info","message":"POST /api/find-case-type","timestamp":"2025-09-03T13:15:43.852Z"}
+{"level":"info","message":"POST /api/get-case-details","timestamp":"2025-09-03T13:16:37.771Z"}
+{"level":"info","message":"POST /api/find-case-type","timestamp":"2025-09-03T13:18:47.140Z"}
+{"level":"info","message":"POST /api/get-case-details","timestamp":"2025-09-03T13:19:42.523Z"}
+{"level":"info","message":"POST /api/get-case-details","timestamp":"2025-09-03T13:20:12.104Z"}
+{"level":"info","message":"POST /api/analyze-breach","timestamp":"2025-09-03T13:20:26.571Z"}
+{"level":"info","message":"Server is running on port 5000","timestamp":"2025-09-10T17:57:15.894Z"}
+{"level":"info","message":"POST /api/analyze-breach","timestamp":"2025-09-10T18:21:56.349Z"}
+{"level":"info","message":"POST /api/analyze-breach","timestamp":"2025-09-10T18:25:41.193Z"}
+{"level":"info","message":"POST /api/analyze-breach","timestamp":"2025-09-10T18:26:37.479Z"}
+{"level":"info","message":"Server is running on port 5000","timestamp":"2025-09-10T18:28:32.848Z"}
+{"level":"info","message":"POST /api/analyze-breach","timestamp":"2025-09-10T18:29:02.414Z"}
+{"level":"info","message":"POST /api/analyze-breach","timestamp":"2025-09-10T18:29:44.222Z"}
+{"level":"info","message":"POST /api/analyze-breach","timestamp":"2025-09-10T18:30:05.443Z"}
+{"level":"info","message":"POST /api/analyze-breach","timestamp":"2025-09-10T18:30:34.321Z"}
+{"level":"info","message":"POST /api/find-case-type","timestamp":"2025-09-10T18:31:35.272Z"}
+{"level":"info","message":"POST /api/find-case-type","timestamp":"2025-09-10T18:31:59.199Z"}
+{"level":"info","message":"POST /api/find-case-type","timestamp":"2025-09-10T18:33:19.343Z"}
+{"level":"info","message":"POST /api/find-case-type","timestamp":"2025-09-10T18:34:21.896Z"}
+{"level":"info","message":"POST /api/get-case-details","timestamp":"2025-09-10T18:34:42.961Z"}
+{"level":"info","message":"POST /api/find-case-type","timestamp":"2025-09-10T18:35:31.867Z"}
+{"level":"info","message":"POST /api/get-case-details","timestamp":"2025-09-10T18:35:39.260Z"}
+{"level":"info","message":"POST /api/get-case-details","timestamp":"2025-09-10T18:54:46.625Z"}
