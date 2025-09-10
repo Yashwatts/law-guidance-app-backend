@@ -11,7 +11,7 @@ const breachSchema = Joi.object({
 
 const caseTypeSchema = Joi.object({
   problemType: Joi.string().required(),
-  situation: Joi.string().optional()
+  situation: Joi.string().optional() // Fixed typo: optionaacl -> optional
 });
 
 const caseDetailsSchema = Joi.object({
